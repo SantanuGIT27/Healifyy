@@ -1,0 +1,30 @@
+*{
+    background-color: rgb(113, 212, 159);
+    
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    display: relative;
+}
+div{
+    /* background-color: blue; */
+    /*display: flex;
+    justify-content: center;*/
+    text-align: center;
+}
+h1{
+    color: rgb(242, 28, 149);
+    background-color: rgb(32, 9, 74);
+    display: inline-block;
+
+}
+#s{
+    color: brown;
+}
+#qr{
+    display: absolute;
+    top: 0px;
+    right: 0px;
+
+}
